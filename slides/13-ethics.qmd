@@ -1,34 +1,40 @@
 ---
 title: "Data ethics"
-date: "2026-12-03"
+date: "2026-12-08"
+format:
+  revealjs:
+    link-external-newwindow: true
 ---
-## Assignment #11
+## Assignment 10
 
-* For each of the three ethical scenarios that follow: 
-  - Read the "reaction article" for that ethical scenario
-  - Write up a short response (around 250 words) summarizing the article and your reactions to it
-
----
-
-## "Big data"
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/4A_A-CmrqpQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+* Write a _datasheet_ for one of your Exam 2 datasets
+* Questions adapted from [Gebru et al. (2021), "Datasheets for Datasets"](https://arxiv.org/abs/1803.09010)
+* Due Wednesday, December 9
 
 ---
 
 ## "You are the product"
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3FmX8SBIeco" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe id="social-dilemma-clip" width="853" height="480" frameborder="0" allowfullscreen></iframe>
+
+```{=html}
+<script>
+(function () {
+  var f = document.getElementById("social-dilemma-clip");
+  if (f) f.src = "https://www.youtube.com/embed/" + "3FmX8SBIeco";
+})();
+</script>
+```
 
 ---
-
-
 
 ## Ethical scenarios
 
 * Location-based services and mobile data analysis
 
-* Ethical usage of ChatGPT
+* AI data centers
+
+* Using AI for work
 
 * Predictive policing
 
@@ -40,25 +46,48 @@ date: "2026-12-03"
 
 ---
 
-## Location-based services
+### Location-based services
 
 * Reaction article: [Your Apps Know Where You Were Last Night, and They're Not Keeping It Secret (_New York Times_)](https://www.nytimes.com/interactive/2018/12/10/business/location-data-privacy-apps.html)
 
 ---
 
-## ChatGPT: discussion and overview
+## AI data centers
+
+<iframe id="data-centers-clip" width="853" height="480" frameborder="0" allowfullscreen></iframe>
+
+```{=html}
+<script>
+(function () {
+  var f = document.getElementById("data-centers-clip");
+  if (f) f.src = "https://www.youtube.com/embed/" + "fqQsExCEEZc";
+})();
+</script>
+```
 
 ---
 
-### ChatGPT
+### AI data centers
 
-* Reaction article: [How to Use ChatGPT and Still Be a Good Person (New York Times)](https://www.nytimes.com/2022/12/21/technology/personaltech/how-to-use-chatgpt-ethically.html)
+* Reaction article: [America's AI industry faces big energy and environmental risks (_NPR_)](https://www.npr.org/2025/10/14/nx-s1-5565147/google-ai-data-centers-growth-environment-electricity)
+
+---
+
+## Using AI for work: discussion and overview
+
+---
+
+### Using AI for work
+
+* Reaction article: [AI is fabricating citations in biomedical studies, researchers find (_CBS News_)](https://www.cbsnews.com/news/ai-hallucinate-citations-medial-research/)
+
+* Reaction article: [Who's to Blame When AI Agents Make a Serious Mistake? (_Entrepreneur_)](https://www.entrepreneur.com/business-news/wharton-study-ai-mistake-who-is-to-blame)
 
 ---
 
 ## Predictive policing
 
-<img src="https://www.pluggedin.com/wp-content/uploads/2019/12/minority-report-2048x1354.jpg" style="width: 650px"></figcaption>
+<img src="https://www.pluggedin.com/wp-content/uploads/2019/12/minority-report-2048x1354.jpg" style="width: 650px">
 
 ---
 

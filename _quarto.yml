@@ -13,6 +13,7 @@ project:
     - notebooks/assignment-07-data-visualization.ipynb
     - notebooks/assignment-08-geographic-visualization.ipynb
     - notebooks/assignment-09-vibe-coding-a-dashboard.qmd
+    - notebooks/assignment-10-datasheet-for-your-dataset.ipynb
     - slides/01-data-literacy.qmd
     - slides/02-programming-1.qmd
     - slides/03-functions-and-iteration.qmd
@@ -23,6 +24,8 @@ project:
     - slides/08-data-visualization.qmd
     - slides/09-geographic.qmd
     - slides/10-interactive.qmd
+    - slides/11-intro-to-ml.qmd
+    - slides/13-ethics.qmd
   resources:
     - GEOG30323-015_Fall2026_Walker.pdf
     - slides/img/10-interactive/obesity-infographic-chatgpt.png
